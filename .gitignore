@@ -1,0 +1,13 @@
+# Runtime material belongs outside the public source tree.
+*
+!/.gitignore
+!/README.md
+!/workflow.py
+!/tools/
+!/tools/audioscan.py
+!/tools/lyrics.py
+!/workflows/
+!/workflows/workbuddy.md
+!/workflows/codex.md
+!/tests/
+!/tests/test_workflow.py
